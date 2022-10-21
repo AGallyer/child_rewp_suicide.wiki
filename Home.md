@@ -1,0 +1,2 @@
+# Summary
+This is a project I led where we wanted to replicate a previous study that found that children experiencing suicidal thoughts have a smaller response to rewards compared to kids who do not experience suicidal thoughts. In short, in two separate samples, we found no evidence for this, suggesting earlier research. The paper outlining this research has been accepted by _Clinical Psychological Science_, and a preprint can be found [here](https://www.biorxiv.org/content/10.1101/2020.05.19.104208v3.full).
